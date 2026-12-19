@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-19T14:42:51.461Z",
+ "checked": "2026-12-19T18:53:53.246Z",
  "source": "Servei Català de Trànsit · DATEX2 vía nap.dgt.es",
  "license": "Datos abiertos de la Generalitat de Catalunya",
- "total": 134,
+ "total": 164,
  "stations": {
   "baqueira": [
    {
@@ -15,6 +15,28 @@
     "since": "2026-11-02T08:00:00+01:00",
     "until": null,
     "severe": true
+   },
+   {
+    "id": "GUID-1534193-2",
+    "road": "C-28",
+    "label": "Regulación del tráfico · cadenas obligatorias",
+    "place": "Naut Aran",
+    "km": "41,9–56,7",
+    "dir": "ambos sentidos",
+    "since": "2026-12-19T16:25:51+01:00",
+    "until": null,
+    "severe": true
+   },
+   {
+    "id": "GUID-1534193-1",
+    "road": "C-28",
+    "label": "Meteorología adversa · nevando",
+    "place": "Naut Aran",
+    "km": "41,9–56,7",
+    "dir": "ambos sentidos",
+    "since": "2026-12-19T16:25:51+01:00",
+    "until": null,
+    "severe": false
    },
    {
     "id": "GUID-1515471-1",
