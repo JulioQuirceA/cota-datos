@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-19T08:40:28.381Z",
+ "checked": "2026-12-19T14:42:51.461Z",
  "source": "Servei Català de Trànsit · DATEX2 vía nap.dgt.es",
  "license": "Datos abiertos de la Generalitat de Catalunya",
- "total": 148,
+ "total": 134,
  "stations": {
   "baqueira": [
    {
@@ -19,13 +19,13 @@
    {
     "id": "GUID-1515471-1",
     "road": "C-13",
-    "label": "Obras · calzada cortada · desvío de carril",
+    "label": "Obras · desvío de carril",
     "place": "Llavorsí",
     "km": "142,1–142,2",
     "dir": "ambos sentidos",
     "since": "2026-10-05T08:00:00+02:00",
     "until": null,
-    "severe": true
+    "severe": false
    }
   ]
  }
