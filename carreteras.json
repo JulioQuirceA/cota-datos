@@ -1,21 +1,10 @@
 {
- "checked": "2026-12-20T16:13:26.919Z",
+ "checked": "2026-12-20T20:09:20.472Z",
  "source": "Servei Català de Trànsit · DATEX2 vía nap.dgt.es",
  "license": "Datos abiertos de la Generalitat de Catalunya",
- "total": 149,
+ "total": 146,
  "stations": {
   "baqueira": [
-   {
-    "id": "GUID-1534404-1",
-    "road": "N-230",
-    "label": "Tráfico denso",
-    "place": "Vielha E Mijaran",
-    "km": "156–159",
-    "dir": "ambos sentidos",
-    "since": "2026-12-20T16:51:52+01:00",
-    "until": null,
-    "severe": false
-   },
    {
     "id": "GUID-1534193-2",
     "road": "C-28",
@@ -46,17 +35,6 @@
     "km": "23,5–56,7",
     "dir": "ambos sentidos",
     "since": "2026-12-19T16:25:51+01:00",
-    "until": null,
-    "severe": false
-   },
-   {
-    "id": "GUID-1534403-1",
-    "road": "C-28",
-    "label": "Tráfico denso · retenciones",
-    "place": "Naut Aran",
-    "km": "30–37",
-    "dir": null,
-    "since": "2026-12-20T16:50:42+01:00",
     "until": null,
     "severe": false
    },
