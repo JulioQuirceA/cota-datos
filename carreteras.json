@@ -1,16 +1,27 @@
 {
- "checked": "2026-12-21T19:43:06.909Z",
+ "checked": "2026-12-22T01:54:01.605Z",
  "source": "Servei Català de Trànsit · DATEX2 vía nap.dgt.es",
  "license": "Datos abiertos de la Generalitat de Catalunya",
- "total": 167,
+ "total": 147,
  "stations": {
   "baqueira": [
    {
+    "id": "GUID-1534193-1",
+    "road": "C-28",
+    "label": "Meteorología adversa · sin paso · nevando",
+    "place": "Alt Àneu",
+    "km": "37,1–49,4",
+    "dir": "ambos sentidos",
+    "since": "2026-12-19T16:25:51+01:00",
+    "until": null,
+    "severe": true
+   },
+   {
     "id": "GUID-1534193-2",
     "road": "C-28",
-    "label": "Regulación del tráfico · cadenas obligatorias",
+    "label": "Regulación del tráfico · carretera cortada",
     "place": "Alt Àneu",
-    "km": "37,1–56,7",
+    "km": "37,1–49,4",
     "dir": "ambos sentidos",
     "since": "2026-12-19T16:25:51+01:00",
     "until": null,
@@ -28,13 +39,24 @@
     "severe": true
    },
    {
-    "id": "GUID-1534193-1",
+    "id": "GUID-1534679-2",
+    "road": "C-28",
+    "label": "Regulación del tráfico · cadenas obligatorias",
+    "place": "Alt Àneu",
+    "km": "49,4–56,7",
+    "dir": "ambos sentidos",
+    "since": "2026-12-21T20:59:28+01:00",
+    "until": null,
+    "severe": true
+   },
+   {
+    "id": "GUID-1534679-1",
     "road": "C-28",
     "label": "Meteorología adversa · nevando",
     "place": "Alt Àneu",
-    "km": "37,1–56,7",
+    "km": "49,4–56,7",
     "dir": "ambos sentidos",
-    "since": "2026-12-19T16:25:51+01:00",
+    "since": "2026-12-21T20:59:28+01:00",
     "until": null,
     "severe": false
    },
