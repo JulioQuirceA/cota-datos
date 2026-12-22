@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-22T08:38:38.062Z",
+ "checked": "2026-12-22T16:13:13.603Z",
  "source": "Servei Català de Trànsit · DATEX2 vía nap.dgt.es",
  "license": "Datos abiertos de la Generalitat de Catalunya",
- "total": 162,
+ "total": 170,
  "stations": {
   "baqueira": [
    {
@@ -53,8 +53,8 @@
     "id": "GUID-1534679-2",
     "road": "C-28",
     "label": "Regulación del tráfico · cadenas obligatorias",
-    "place": "Alt Àneu",
-    "km": "49,4–56,7",
+    "place": "Esterri D'Àneu",
+    "km": "49,4–64,1",
     "dir": "ambos sentidos",
     "since": "2026-12-21T20:59:28+01:00",
     "until": null,
@@ -75,8 +75,8 @@
     "id": "GUID-1534679-1",
     "road": "C-28",
     "label": "Meteorología adversa · nevando",
-    "place": "Alt Àneu",
-    "km": "49,4–56,7",
+    "place": "Esterri D'Àneu",
+    "km": "49,4–64,1",
     "dir": "ambos sentidos",
     "since": "2026-12-21T20:59:28+01:00",
     "until": null,
