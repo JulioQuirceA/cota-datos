@@ -1,21 +1,10 @@
 {
- "checked": "2026-12-23T08:32:18.352Z",
+ "checked": "2026-12-23T16:00:35.449Z",
  "source": "Servei Català de Trànsit · DATEX2 vía nap.dgt.es",
  "license": "Datos abiertos de la Generalitat de Catalunya",
- "total": 178,
+ "total": 160,
  "stations": {
   "baqueira": [
-   {
-    "id": "GUID-1534750-2",
-    "road": "C-28",
-    "label": "Regulación del tráfico · cadenas obligatorias",
-    "place": "Naut Aran",
-    "km": "30,2–37,1",
-    "dir": "ambos sentidos",
-    "since": "2026-12-22T07:55:39+01:00",
-    "until": null,
-    "severe": true
-   },
    {
     "id": "GUID-1534193-1",
     "road": "C-28",
@@ -61,15 +50,26 @@
     "severe": true
    },
    {
-    "id": "GUID-1534750-1",
+    "id": "GUID-1535026-1",
     "road": "C-28",
-    "label": "Meteorología adversa · nevando",
-    "place": "Naut Aran",
-    "km": "30,2–37,1",
+    "label": "Regulación del tráfico · carretera cortada",
+    "place": "Alt Àneu",
+    "km": "50,5–51",
     "dir": "ambos sentidos",
-    "since": "2026-12-22T07:55:39+01:00",
+    "since": "2026-12-23T10:54:01+01:00",
     "until": null,
-    "severe": false
+    "severe": true
+   },
+   {
+    "id": "GUID-1535026-2",
+    "road": "C-28",
+    "label": "Accidente · sin paso",
+    "place": "Alt Àneu",
+    "km": "50,5–51",
+    "dir": "ambos sentidos",
+    "since": "2026-12-23T10:54:01+01:00",
+    "until": null,
+    "severe": true
    },
    {
     "id": "GUID-1534679-1",
